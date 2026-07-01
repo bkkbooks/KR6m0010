@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR6m0010/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: line-break, offset: 0, content: '', id: KR6m0010_T_000-0212b11, ed: T, 'n': 0212b11}
+  - {type: line-break, offset: 0, content: '', id: KR6m0010_T_000-0212b12, ed: T, 'n': 0212b12}
+  - {type: line-break, offset: 0, content: '', id: KR6m0010_T_000-0212b13, ed: T, 'n': 0212b13}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6m0010_T_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6m0010_T_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6m0010_T_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '1', id: KR6m0010_T_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '8', id: KR6m0010_T_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '2', id: KR6m0010_T_000-bkkpn6}
+  - {type: punctuation, offset: 0, content: '6', id: KR6m0010_T_000-bkkpn7}
+  - {type: punctuation, offset: 0, content: '[', id: KR6m0010_T_000-bkkpn8}
+  - {type: punctuation, offset: 0, content: c, id: KR6m0010_T_000-bkkpn9}
+  - {type: punctuation, offset: 0, content: f, id: KR6m0010_T_000-bkkpn10}
+  - {type: punctuation, offset: 0, content: ., id: KR6m0010_T_000-bkkpn11}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6m0010_T_000-bkkpn12}
+  - {type: punctuation, offset: 0, content: o, id: KR6m0010_T_000-bkkpn13}
+  - {type: punctuation, offset: 0, content: s, id: KR6m0010_T_000-bkkpn14}
+  - {type: punctuation, offset: 0, content: ., id: KR6m0010_T_000-bkkpn15}
+  - {type: punctuation, offset: 0, content: '1', id: KR6m0010_T_000-bkkpn16}
+  - {type: punctuation, offset: 0, content: '5', id: KR6m0010_T_000-bkkpn17}
+  - {type: punctuation, offset: 0, content: '6', id: KR6m0010_T_000-bkkpn18}
+  - {type: punctuation, offset: 0, content: '8', id: KR6m0010_T_000-bkkpn19}
+  - {type: punctuation, offset: 0, content: ',', id: KR6m0010_T_000-bkkpn20}
+  - {type: punctuation, offset: 0, content: '1', id: KR6m0010_T_000-bkkpn21}
+  - {type: punctuation, offset: 0, content: '8', id: KR6m0010_T_000-bkkpn22}
+  - {type: punctuation, offset: 0, content: '2', id: KR6m0010_T_000-bkkpn23}
+  - {type: punctuation, offset: 0, content: '5', id: KR6m0010_T_000-bkkpn24}
+  - {type: punctuation, offset: 0, content: ']', id: KR6m0010_T_000-bkkpn25}
+  - {type: line-break, offset: 0, content: '', id: KR6m0010_T_000-0212b14, ed: T, 'n': 0212b14}
+  body: []
+  back: []
+hash: sha256:3620f7fbbefae98e58fe62a2a461fad255a301542307cda387d71546775581d9

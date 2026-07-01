@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6m0010/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 十二門論宗致義記
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T42/T42n1826.xml
+    old_id: T42n1826
+hash: sha256:0554c7d2359433b09e3a6fc9b77af21e91f3c8d9b75ab127216243fb878bf9b5

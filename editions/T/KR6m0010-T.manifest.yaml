@@ -1,0 +1,290 @@
+canonical_identifier: bkk:krp/KR6m0010/T/v1
+canonical_location: https://kanripo.org/bkk/KR6m0010/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 十二門論宗致義記
+  identifiers:
+    krp: KR6m0010
+    cbeta: T42n1826
+    cbeta_old_id: T42n1826
+    authorityid: CA0003046
+    json_key: T1826
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T42/T42n1826.xml
+    old_id: T42n1826
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6m0010_000-T.yaml, hash: 'sha256:0554c7d2359433b09e3a6fc9b77af21e91f3c8d9b75ab127216243fb878bf9b5'}
+  - {seq: 1, filename: KR6m0010_001-T.yaml, hash: 'sha256:8defe8adaaeb193fba3bf324406eceb372b0acf092818893ec7b9200849541f2'}
+  - {seq: 2, filename: KR6m0010_002-T.yaml, hash: 'sha256:835ba7dc3d90a0ee4aa07697d9b5e8986d6c6db94e17ff50b13e3b1c4b4bc293'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6m0010_000-T.markers.yaml, hash: 'sha256:f5373b990d0d527177bbd7816cf9847747a142b4a3ad7f3a93c7a54cd08203d0'}
+  - {seq: 1, role: markers, filename: assets/KR6m0010_001-T.markers.yaml, hash: 'sha256:08d21ba70dc1651fc0278abf485874b4b2ab90cd874da023d4b936b1ecebd820'}
+  - {seq: 2, role: markers, filename: assets/KR6m0010_002-T.markers.yaml, hash: 'sha256:fbab90c29432ef383c834eb67b079bdfb5dcf94f10e4fe48135ff8954f14fbdb'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 12891
+  label: 十二門論宗致義記卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-mulu-1
+    span:
+    - body
+    - 280
+    - 280
+  label: 1 十門分別(上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-mulu-2
+    span:
+    - body
+    - 339
+    - 339
+  label: 1 教起所因
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-mulu-3
+    span:
+    - body
+    - 607
+    - 607
+  label: 2 藏部所攝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-mulu-4
+    span:
+    - body
+    - 736
+    - 736
+  label: 3 顯教分齊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-mulu-5
+    span:
+    - body
+    - 2039
+    - 2039
+  label: 4 教所被機
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-mulu-6
+    span:
+    - body
+    - 2266
+    - 2266
+  label: 5 能詮教體
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-mulu-7
+    span:
+    - body
+    - 2377
+    - 2377
+  label: 6 所詮宗趣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-mulu-8
+    span:
+    - body
+    - 9097
+    - 9097
+  label: 7 造論時代
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-mulu-9
+    span:
+    - body
+    - 9267
+    - 9267
+  label: 8 傳譯緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-mulu-10
+    span:
+    - body
+    - 9412
+    - 9412
+  label: 9 釋論題目
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-mulu-11
+    span:
+    - body
+    - 10168
+    - 10168
+  label: 10 隨文解釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-mulu-12
+    span:
+    - body
+    - 11389
+    - 11389
+  label: 2 開宗解釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6m0010_T_001-mulu-13
+    span:
+    - body
+    - 11422
+    - 11422
+  label: 1 觀因緣門(上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0010_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 13960
+  label: 十二門論宗致義記卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0010_T_002-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 2 觀有果無果門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0010_T_002-mulu-2
+    span:
+    - body
+    - 3231
+    - 3231
+  label: 3 觀緣門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0010_T_002-mulu-3
+    span:
+    - body
+    - 3978
+    - 3978
+  label: 4 觀相門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0010_T_002-mulu-4
+    span:
+    - body
+    - 6461
+    - 6461
+  label: 5 觀有相無相門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0010_T_002-mulu-5
+    span:
+    - body
+    - 6809
+    - 6809
+  label: 6 觀一異門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0010_T_002-mulu-6
+    span:
+    - body
+    - 7867
+    - 7867
+  label: 7 觀有無門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0010_T_002-mulu-7
+    span:
+    - body
+    - 8720
+    - 8720
+  label: 8 觀性門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0010_T_002-mulu-8
+    span:
+    - body
+    - 9745
+    - 9745
+  label: 9 觀因果門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0010_T_002-mulu-9
+    span:
+    - body
+    - 10016
+    - 10016
+  label: 10 觀作者門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0010_T_002-mulu-10
+    span:
+    - body
+    - 12274
+    - 12274
+  label: 11 觀三時門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6m0010_T_002-mulu-11
+    span:
+    - body
+    - 13220
+    - 13220
+  label: 12 觀生門(下)
+  type: mulu
+  level: 1
+hash: sha256:175e5d5d024f68e8474041268e5b1027775aa7d6e65678a8fbb344061793621a
